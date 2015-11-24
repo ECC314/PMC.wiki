@@ -22,7 +22,7 @@ Existing command aliases:
 
 
 ### Installation instructions
-It is recommended to place all .txt files obtained from the .zip file (except the README file) inside  
+It is recommended to place all .txt files obtained from the [.zip file](https://github.com/ECC314/PMC/archive/master.zip) (except the README file) inside  
 `.minecraft/liteconfig/common/macros` (which will be referenced as the ***macros*** folder later on) to prevent any issues with missing files.
 
 Bind `$$<PMC_Core.txt>` to the **onSendChatMessage** event.
