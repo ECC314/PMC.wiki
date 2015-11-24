@@ -9,7 +9,7 @@ It is recommended to place all .txt files obtained from the [.zip file](https://
 `.minecraft/liteconfig/common/macros` to prevent any issues with missing files.
 
 The following modules are currently available:
-- [Statistics](../Statistics)
+- [Statistics](Statistics)
 - ChatAlert
 - ToolSwitcher
 - SurvivalGames (Attention - may not work properly.)
