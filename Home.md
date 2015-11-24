@@ -6,7 +6,7 @@
 PMC is based on the idea of adding additional functionalities by adding additional files, a.k.a. modules. Information about how to install each module will be added at the respective wiki pages.
 
 The following modules are currently available:
-- Statistics
+- [Statistics](../Statistics)
 - ChatAlert
 - ToolSwitcher
 - SurvivalGames (Attention - may not work properly.)
