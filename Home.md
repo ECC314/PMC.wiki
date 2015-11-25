@@ -11,7 +11,7 @@ The following modules are currently available:
 - [Statistics](Statistics)
 - [JoinAlert](JoinAlert)
 - [ToolSwitcher](ToolSwitcher)
-- [SurvivalGames](SurvivalGames) (Attention - may not work properly.)
+- [SurvivalGames](SurvivalGames)
 - [ShoutIgnore](ShoutIgnore)
 
 -----------
