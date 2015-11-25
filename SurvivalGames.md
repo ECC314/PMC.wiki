@@ -1,4 +1,4 @@
-# SurvivalGames
+# SurvivalGames module
 
 Features:
 - Automated /sg vote when joining an arena.
