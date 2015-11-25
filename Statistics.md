@@ -1,5 +1,4 @@
-# Statistics
-The Statistics module has been designed to keep track of various types of data.
+# Statistics module
 
 Features:
 - Statistics about voting, farming, mining and general chat analysis.
