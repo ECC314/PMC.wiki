@@ -6,5 +6,5 @@ Modules
 - [Statistics](Statistics)  
 - [JoinAlert](JoinAlert)
 - [ToolSwitcher](ToolSwitcher)
-- SurvivalGames
-- ShoutIgnore
+- [SurvivalGames](SurvivalGames)
+- [ShoutIgnore](ShoutIgnore)
