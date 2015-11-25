@@ -1,5 +1,4 @@
-# JoinAlert
-The JoinAlert module sends an ingame message when a player of a watched group logs on.
+# JoinAlert module
 
 Features:
 - Receive an alert when a watched player joins.
