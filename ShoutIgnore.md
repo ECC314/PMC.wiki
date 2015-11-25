@@ -1,4 +1,4 @@
-# ShoutIgnore
+# ShoutIgnore module
 
 Features:
 - Toggle the visibility of \[SHOUT\] messages if you wish to ignore them.
