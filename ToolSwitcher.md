@@ -1,4 +1,4 @@
-# ToolSwitcher
+# ToolSwitcher module
 
 Features:
 - Automated selection of the appropriate mining tool for materials.
