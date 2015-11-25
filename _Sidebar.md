@@ -5,3 +5,6 @@ General
 Modules  
 - [Statistics](Statistics)  
 - [JoinAlert](JoinAlert)
+- [ToolSwitcher](ToolSwitcher)
+- SurvivalGames
+- ShoutIgnore
