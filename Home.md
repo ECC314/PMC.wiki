@@ -10,7 +10,7 @@ For the setup of the Core module itself, please refer to the [Setup page](Setup)
 The following modules are currently available:
 - [Statistics](Statistics)
 - [JoinAlert](JoinAlert)
-- ToolSwitcher
+- [ToolSwitcher](ToolSwitcher)
 - SurvivalGames (Attention - may not work properly.)
 - ShoutIgnore
 
