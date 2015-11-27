@@ -26,7 +26,7 @@ For example, `.tool set fortune 5` would set the slot of the fortune pickaxe to 
 
 ### Installation instructions
 Bind `$${EXEC(PMC_ToolSwitch.txt,PMC_TS)}$$` to the **onChat** event.  
-Use `.tool set <tool> <slot>` for the fortune pickaxe, the silk touch pickaxe, the axe, the shovel and the sword.
+Use `.tool set <tool> <slot>` for the fortune pickaxe, the silk touch pickaxe, the axe, the shovel and the sword.  
 *Optional*: Bind `$${TOGGLE(@pmctoolswitch)}$$` to any key you wish in order to toggle it with that key.
 
 
