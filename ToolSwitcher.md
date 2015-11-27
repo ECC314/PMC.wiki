@@ -5,21 +5,28 @@ Features:
 - Toggle via a command or a key press (key optional).
 - Selects a weapon when pointed at mobs.
 
-**Important**: Due to the way it works, you need to set up your hotbar like this, 1 being the far left:  
-1 - Silk touch pickaxe  
-2 - Shovel  
-3 - Axe  
-4 - Sword  
-9 - Fortune pickaxe
 
 ### Command(s)
 `.tool`  
+`.tool set <tool> <slot>`
 
-This command is used to toggle the macro in case you want to place blocks or simply not use the macro for now.
+Parameter explanation:  
+`<needed>`
+
+Without `set`, the command is used to toggle the macro in case you want to place blocks or simply not use the macro for now.  
+Using `set` you can set the slot ID of the following \<tool\> items:
+- silk (Silk touch pickaxe)
+- shovel
+- axe
+- sword
+- fortune (Fortune Pickaxe)
+
+For example, `.tool set fortune 5` would set the slot of the fortune pickaxe to the fifth from the left. This means any materials that can be fortuned (for example coal ore) will be mined using the tool in slot 5.
 
 
 ### Installation instructions
 Bind `$${EXEC(PMC_ToolSwitch.txt,PMC_TS)}$$` to the **onChat** event.  
+Use `.tool set <tool> <slot>` for the fortune pickaxe, the silk touch pickaxe, the axe, the shovel and the sword.
 *Optional*: Bind `$${TOGGLE(@pmctoolswitch)}$$` to any key you wish in order to toggle it with that key.
 
 
