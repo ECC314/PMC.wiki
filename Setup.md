@@ -26,7 +26,7 @@ It is recommended to place all .txt files obtained from the [.zip file](https://
 `.minecraft/liteconfig/common/macros` (which will be referenced as the ***macros*** folder later on) to prevent any issues with missing files.
 
 Bind `$$<PMC_Core.txt>` to the **onSendChatMessage** event.
-
+Important: Make sure that you actually select *onSendChatMessage* and not the similar *onChat*.
 
 ### Required files
 Make sure the following files are inside your ***macros*** folder:
