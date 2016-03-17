@@ -14,11 +14,11 @@ This command is used to toggle the macro in case you want to temporarily disable
 Bind `$$<PMC_Join.txt>` to the **onPlayerJoin** event.  
 
 *Optional*:
-Add a *Textarea* named `LastJoined_Ingame` to the **inGame** GUI.
+Add a *Textarea* named `LastJoined_Ingame` to the **inGame** GUI. This will show a list of *all* players that joined recently; special user groups will be marked with colours.
 
 
 ### Required files
 Make sure the following files are inside your ***macros*** folder:
 - PMC_Core.txt
 - PMC_Internal_Join.txt
-- PMCJoin.txt
+- PMC_Join.txt
