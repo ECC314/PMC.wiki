@@ -10,6 +10,8 @@ For the setup of the Core module itself, please refer to the [Setup page](Setup)
 The following modules are currently available:
 - [Statistics](Statistics)
 - [JoinAlert](JoinAlert)
+- [Timer](Timer)
+- [Music](Music)
 - [ToolSwitcher](ToolSwitcher)
 - [SurvivalGames](SurvivalGames)
 - [ShoutIgnore](ShoutIgnore)
