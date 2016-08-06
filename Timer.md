@@ -4,10 +4,12 @@ Features:
 - Define the timer setting in hours, minutes and seconds.
 - Alert in chat once time runs out.
 - Optional countdown display label.
+- The ability to pause the timer.
 
 
 ### Command(s)
 `.timer [<hours>h] [<minutes>m] [<seconds>s]`  
+`.timer pause`
 
 
 Parameter explanation:  
